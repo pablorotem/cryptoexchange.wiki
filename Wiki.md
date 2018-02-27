@@ -27,7 +27,7 @@ txbits_testnet=# \q
 
 Open Terminal and run
 ```
-git clone https://github.com/txbits/txbits.git
+git clone https://github.com/pablorotem/cryptoexchange/txbits.git
 cd txbits/
 ./txbits.sh compile
 ./txbits.sh gen-idea
